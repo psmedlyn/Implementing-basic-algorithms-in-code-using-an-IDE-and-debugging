@@ -1,0 +1,55 @@
+PROGRAM SaleRecord
+PRINT "Enter index "
+INPUT  index from user 
+GET     index 
+
+SET    Array of PID,PName,PPrice,Pqty,Rev
+SET    Dist=0,
+    TotalRev=0,
+    NetRev=0,
+    disRate=0.1
+
+INPUT for (int i=0,i<Revenue.length,i++)
+    PID,
+      PName,
+      PPrice,
+      Pqty,
+      SearchID
+
+GET four array as PID, PPrice,Pqty, and one string as PName
+
+COMPUTE Revenue=PPricePqty
+PRINT Revenue
+
+COMPUTE for TotalRev (int i=0,i<Revenue.length,i++)
+        TotalRev+=Rev[i]
+        Return TotalRevenue;
+
+CCOMPUTE Dis
+        if (total>10000)
+        Dis=TotalRevRate
+        return Discount;
+
+COMPUTE  NetReve=TotalRev-Dis
+        return NetRevenue;
+
+PRINT    "ProductID    ProductName    ProductPrice    ProductQuantity        Revenue    "
+PRINT    "==============================================================================="
+
+PRINT   for(int i=0,i<id.length,i++)
+    "ProductID[i]+"/t/t"+ProductName[i]+"/t/t"+ProductPrice[i]+"/t/t"+ProductQuantity[i]+"/t/t"+Revenue[i]+"
+         ======================================================================================================
+         "\t\t\t\t\t Total Revenue:\t "+Total
+         "\t\t\t\t\t Discount:\t "+Discount
+         "\t\t\t\t\t Net Revenue:\t "+NetRevenue
+PRINT "Enter ID which you want to search"
+INPUT  SearchID from user 
+GET     SearchID 
+        count for SearchID (int  i= 0; i<id.length; i++)
+        if(id[i]==SearchID)
+        Print "ProductID[i]+"/t/t"+ProductName[i]+"/t/t"+ProductPrice[i]+"/t/t"+ProductQuantity[i]+"/t/t"+Revenue[i]+"
+        break
+        else
+    PRINT "No result to show"
+
+END
